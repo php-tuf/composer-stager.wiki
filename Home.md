@@ -3,6 +3,10 @@
 * [Project glossary](../Project-glossary)
 * [Limitations and known issues](../Limitations-and-known-issues)
 
+## Contributors
+
+* [Coding standards](../Coding-standards)
+
 ## Maintainers
 
 * [Release playbook](../Release-playbook)
