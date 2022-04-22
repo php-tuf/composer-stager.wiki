@@ -1,5 +1,3 @@
-# Limitations and Known Issues
-
 1. rsync versions 2.x and 3.x are supported.
 
 1. rsync is not supported at all on Windows.
