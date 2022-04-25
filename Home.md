@@ -9,4 +9,5 @@
 
 ## Maintainers
 
+* [Branching & versioning](Branching-&-versioning)
 * [Release playbook](Release-playbook)
