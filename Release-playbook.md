@@ -15,7 +15,7 @@
 
 | Branch | Version |
 |---|---|
-| main | v2.1.0 |
-| hotfix/0.1.1 | v2.1.1 |
-| develop | v2.2.x-dev |
-| support/1.x | v1.0.x-dev |
+| `main` | `v2.1.0` |
+| `hotfix/0.1.1` | `v2.1.1` |
+| `develop` | `v2.2.x-dev` |
+| `support/1.x` | `v1.0.x-dev` |
