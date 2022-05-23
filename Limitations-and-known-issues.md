@@ -5,3 +5,5 @@
 1. [Universal naming convention (UNC) paths](https://docs.microsoft.com/en-us/dotnet/standard/io/file-path-formats#unc-paths) are not supported.
 
 1. Having the active and staging directories both in the temp directory is not supported.
+
+1. Symlinks are not supported.
