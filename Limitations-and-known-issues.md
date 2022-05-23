@@ -7,3 +7,5 @@
 1. Having the active and staging directories both in the temp directory is not supported.
 
 1. Symlinks are not supported.
+
+1. Not all infrastructure classes do anything with the output callback.
