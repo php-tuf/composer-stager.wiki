@@ -1,4 +1,4 @@
-1. Symlinks are not supported. They are essentially unsupport<em>able</em> due to intrinsic limitations, not to mention the practically endless number of edge cases.
+1. Symlinks are not supported. (They are essentially unsupport<em>able</em> due to intrinsic limitations, not to mention the practically endless number of edge cases.)
 
 1. rsync versions 2.x and 3.x are supported.
 
