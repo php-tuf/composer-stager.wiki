@@ -4,6 +4,7 @@
 1. Run automated tests with `composer all`.
 1. Create a release tag. (See [Branching & versioning](Branching-&-versioning).)
     1. Choose a [semantic version](https://semver.org/) number (`x.y.z`).
+    1. Update the [branch alias](https://getcomposer.org/doc/articles/aliases.md) in `composer.json` if necessary.
     1. Start the release with `git flow release start x.y.z`.
     1. Finish the release with `git flow release finish x.y.z`.
     1. Push the release tag to GitHub along with the updated `develop` and `main` branches.
