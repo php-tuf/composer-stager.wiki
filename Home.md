@@ -5,7 +5,7 @@
 
 ## Contributors
 
-* [Coding standards](Coding-standards)
+* [Coding standards & style guide](Coding-standards-&-style-guide)
 
 ## Maintainers
 
