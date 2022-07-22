@@ -18,7 +18,7 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 
 ## Application architecture
 
-The project aspires to a good [domain-driven design](https://martinfowler.com/bliki/DomainDrivenDesign.html). It begins with separate domain and infrastructure layers (where the infrastructure may depend on the domain, but not the other way around). Classes are organized into services, value objects, factories, and other domain concepts. c.f. [Domain-Driven Design: Tackling Complexity in the Heart of Software ](https://www.goodreads.com/book/show/179133.Domain_Driven_Design) by Eric Evans.
+The project aspires to a good [domain-driven design](https://martinfowler.com/bliki/DomainDrivenDesign.html). It begins with separate domain and infrastructure layers (where the infrastructure may depend on the domain, but not the other way around). Classes are organized into services, value objects, aggregate, and other domain concepts. c.f. [Domain-Driven Design: Tackling Complexity in the Heart of Software ](https://www.goodreads.com/book/show/179133.Domain_Driven_Design) by Eric Evans.
 
 The design details are enforced, as much as possible, by automated tools. 
 See [Coding standards & style guide](https://github.com/php-tuf/composer-stager/wiki/Coding-standards-&-style-guide).
