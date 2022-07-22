@@ -9,5 +9,6 @@
 
 ## Maintainers
 
+* [Software architecture & design](Software-architecture-&-design)
 * [Branching & versioning](Branching-&-versioning)
 * [Release playbook](Release-playbook)
