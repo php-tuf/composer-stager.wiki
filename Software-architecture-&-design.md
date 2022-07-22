@@ -13,7 +13,7 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 │   ├── PHPStan
 │   └── PHPUnit
 ├── var # Temporary files (created by testing tools) that do not get committed to the repository.
-└── * # Standard project documentation and config files, e.g., README.md and composer.json.
+└── <root> # Standard project documentation and config files, e.g., README.md and composer.json.
 ```
 
 ## Application architecture
