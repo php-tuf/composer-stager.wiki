@@ -14,3 +14,4 @@ Composer Stager aims at the highest level of quality standards. As many as possi
 Other standards cannot realistically be enforced by automated tools because they involve human judgment:
 
 * Docblock annotation descriptions, e.g., `@parameter` and `@return`, should be the same wherever they appear with the same meaning. For example, `@param int|null $timeout` should have the same description on every function that takes it.
+* Paths, executables, and machine names, such as variables and functions, in user messages must be double-quotes. For example, `'Failed to create directory at "/var/www/staging".'` or `'The "composer" executable cannot be found.'`.
