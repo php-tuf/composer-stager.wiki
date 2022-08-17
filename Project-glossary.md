@@ -1,3 +1,10 @@
+* [Active directory](#active-directory)
+* [Begin](#begin)
+* [Clean](#clean)
+* [Commit](#commit)
+* [Staging directory](#staging-directory)
+* [Stage](#stage)
+
 ## Active directory
 
 The Composer root of the live application. cf. [staging directory](#staging-directory).
