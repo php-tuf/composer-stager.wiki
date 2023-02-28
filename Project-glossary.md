@@ -1,9 +1,10 @@
-* [Active directory](#active-directory)
-* [Begin](#begin)
-* [Clean](#clean)
-* [Commit](#commit)
-* [Staging directory](#staging-directory)
-* [Stage](#stage)
+- [Active directory](#active-directory)
+- [Begin](#begin)
+- [Clean](#clean)
+- [Codebase](#codebase)
+- [Commit](#commit)
+- [Staging directory](#staging-directory)
+- [Stage](#stage)
 
 ## Active directory
 
@@ -16,6 +17,10 @@ To start the total staging process by copying the [active directory](#active-dir
 ## Clean
 
 To completely remove the [staging directory](#staging-directory). cf. [begin](#begin), [stage](#stage), and [commit](#commit).
+
+## Codebase
+
+The files and directories that are the subject of the total staging process, as they are in the [active directory](#active-directory) or the [staging directory](#staging-directory), respectively: the active codebase or the staged codebase.
 
 ## Commit
 
