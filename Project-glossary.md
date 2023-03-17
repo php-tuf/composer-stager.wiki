@@ -8,7 +8,7 @@
 
 ## Active directory
 
-The Composer root of the live application. cf. [staging directory](#staging-directory).
+The Composer root of the live [codebase](#codebase). cf. [staging directory](#staging-directory).
 
 ## Begin
 
