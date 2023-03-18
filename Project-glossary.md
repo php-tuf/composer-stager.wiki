@@ -8,15 +8,15 @@
 
 ## Active directory
 
-The Composer root of the live [codebase](#codebase). cf. [staging directory](#staging-directory).
+The Composer root of the live [codebase](#codebase).
 
 ## Begin
 
-To start the total staging process by copying the [active directory](#active-directory) to the [staging directory](#staging-directory). cf. [stage](#stage), [commit](#commit), and [clean](#clean).
+To start the total staging process by copying the [active directory](#active-directory) to the [staging directory](#staging-directory).
 
 ## Clean
 
-To completely remove the [staging directory](#staging-directory). cf. [begin](#begin), [stage](#stage), and [commit](#commit).
+To completely remove the [staging directory](#staging-directory).
 
 ## Codebase
 
@@ -24,7 +24,7 @@ The files and directories that are the subject of the total staging process, as 
 
 ## Commit
 
-To make staged changes live by syncing the [active directory](#active-directory) with the [staging directory](#staging-directory) (or syncing the staging directory _to_ the active directory, if you prefer). cf. [begin](#begin), [stage](#stage), and [clean](#clean).
+To make staged changes live by syncing the [active directory](#active-directory) with the [staging directory](#staging-directory) (or syncing the staging directory _to_ the active directory, if you prefer).
 
 ## Staging directory
 
@@ -32,4 +32,4 @@ A non-live copy of the [active directory](#active-directory) where changes can b
 
 ## Stage
 
-To perform one or more commands on the [staging directory](#staging-directory). cf. [begin](#begin), [commit](#commit), and [clean](#clean).
+To perform one or more commands on the [staging directory](#staging-directory).
