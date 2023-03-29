@@ -2,6 +2,7 @@
 
 * [Project glossary](Project-glossary)
 * [Limitations and known issues](Limitations-and-known-issues)
+* [Backwards compatibility and internal API policy](Backwards-compatibility-and-internal-API-policy)
 
 ## Contributors
 
