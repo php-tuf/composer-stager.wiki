@@ -1,0 +1,30 @@
+<!-- Modeled on https://www.drupal.org/about/core/policies/core-change-policies/bc-policy. -->
+
+This document defines which parts of the Composer Stager codebase are considered stable and reliable APIs, and which parts client code should not rely on.
+
+## API definition
+
+All classes in the Composer Stager codebase are designated either public or internal:
+
+<dl>
+  <dt>Public APIs</dt>
+  <dd>Public APIs are considered stable and reliable, and client code can safely depend them. They will not be changed or removed between major releases except in critical cases such as a security issue.</dd>
+
+  <dt>Internal APIs</dt>
+  <dd>Client code should avoid calling internal APIs because they might change in minor releases.</dd>
+</dl>
+
+_All classes_ in the `src` directory are tagged accordingly. _Everything else_ is implicitly considered internal.
+
+### @api
+
+These constitute the public API:
+
+* Interfaces
+* Abstract classes
+* Factories
+* Exceptions
+
+### @internal
+
+All other concrete classes are considered internal. This includes, by extension, dependencies and class hierarchies. Most notably, that means that preconditions may be added or changed at any time. As long as you use a service container with autowiring enabled, such changes will be automatically applied without interruption to you. As long as you depend on interfaces, you can still replace concrete implementations and decorate preconditions.
