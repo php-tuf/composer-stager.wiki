@@ -6,12 +6,11 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 ```yaml
 .
 ├── config # Application configuration, e.g., the services container.
+├── phpstan # Custom PHPStan rules.
 ├── src # Production code, organized by application layer, cf. deptrac.yaml
 │   ├── Domain
 │   └── Infrastructure
-├── tests # Automated tests and scanners, organized by tool.
-│   ├── PHPStan
-│   └── PHPUnit
+├── tests # Automated tests (PHPUnit).
 ├── var # Temporary files (created by testing tools) that do not get committed to the repository.
 └── <root> # Standard project documentation and config files, e.g., README.md and composer.json.
 ```
