@@ -11,20 +11,15 @@ All classes in the Composer Stager codebase are designated either public or inte
   <dd>Public APIs are considered stable and reliable, and client code can safely depend them. They will not be changed or removed between major releases except in critical cases such as a security issue.</dd>
 
   <dt>Internal APIs</dt>
-  <dd>Client code should avoid calling internal APIs because they might change in minor releases.</dd>
+  <dd>Client code should avoid calling internal APIs because they might be or removed at any time without notice.</dd>
 </dl>
 
 _All classes_ in the `src` directory are tagged accordingly. _Everything else_ is implicitly considered internal.
 
 ### @api
 
-These constitute the public API:
-
-* Interfaces
-* Abstract classes
-* Factories
-* Exceptions
+The source code in `src/API` constitutes the public API, including interfaces, traits, and exceptions. The API layer includes no concrete implementations. Services should be injected by their interfaces using an autoloader. See [Configuring services](https://github.com/php-tuf/composer-stager#configuring-services).
 
 ### @internal
 
-All other concrete classes are considered internal. This includes, by extension, dependencies and class hierarchies. Most notably, that means that preconditions may be added or changed at any time. As long as you use a service container with autowiring enabled, such changes will be automatically applied without interruption to you. As long as you depend on interfaces, you can still replace concrete implementations and decorate preconditions.
+All other source code, i.e., in `src/Internal`, is considered internal. This includes, by extension, dependencies and class hierarchies. Most notably, that means that preconditions may be added or changed at any time. As long as you use a service container with autowiring enabled, such changes will be automatically applied without interruption to you. As long as you depend on interfaces, you can still replace concrete implementations and decorate preconditions.
