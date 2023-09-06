@@ -12,6 +12,8 @@ Composer Stager was created by the [Drupal](https://www.drupal.org/) community. 
 | Current | Current | Newest available | `10.1.2` |
 | Current | Next | Dev | `11.x-dev` |
 
+New major versions **shall** be released as needed to provide this compatibility.
+
 Support branches **may** be maintained for compatibility with older versions on a case-by-case basis.
 
 ## See also
