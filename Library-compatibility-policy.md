@@ -4,13 +4,13 @@ This document defines Composer Stager's compatibility policy for specific projec
 
 Composer Stager was created by the [Drupal](https://www.drupal.org/) community. It **shall** be installable at any time via Composer in a vanilla installation of the following versions of Drupal core. (See [Drupal core release cycle](https://www.drupal.org/about/core/policies/core-release-cycles/schedule). Examples taken September 6, 2023.)
 
-| Major | Minor | Point | Example |
+| Major version | Minor version | Point release | Example |
 |---|---|---|---|
 | Current | Oldest supported | Oldest available | `10.0.0` |
 | Current | Oldest supported | Newest available | `10.0.10` |
 | Current | Current | Oldest available | `10.1.0` |
 | Current | Current | Newest available | `10.1.2` |
-| Current | Next dev | n/a | `11.x-dev` |
+| Current | Next | Dev | `11.x-dev` |
 
 New major versions **shall** be released as needed to provide this compatibility.
 
