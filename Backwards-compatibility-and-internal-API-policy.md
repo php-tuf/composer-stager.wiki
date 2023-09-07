@@ -23,3 +23,7 @@ The source code in `src/API` constitutes the public API, including interfaces, t
 ### @internal
 
 All other source code, i.e., in `src/Internal`, is considered internal. This includes, by extension, dependencies and class hierarchies. Most notably, that means that preconditions may be added or changed at any time. As long as you use a service container with autowiring enabled, such changes will be automatically applied without interruption to you. As long as you depend on interfaces, you can still replace concrete implementations and decorate preconditions.
+
+## See also
+
+[Library compatibility policy](https://github.com/php-tuf/composer-stager/wiki/Library-compatibility-policy)
