@@ -7,6 +7,7 @@
 ## Contributors
 
 * [Coding standards & style guide](Coding-standards-&-style-guide)
+* [Automated testing](Automated-testing)
 
 ## Maintainers
 
