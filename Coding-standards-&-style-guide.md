@@ -1,13 +1,8 @@
 ## Coding standards
 
-Composer Stager aims at the highest level of quality standards. As many as possible are enforced by static analysis tools:
+Composer Stager uses [**PHP_CodeSniffer** (PHPCS)](https://github.com/squizlabs/PHP_CodeSniffer) ([`phpcs.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpcs.xml.dist)) to automatically enforce as many coding standards as possible.
 
-* [**PHP_CodeSniffer** (PHPCS)](https://github.com/squizlabs/PHP_CodeSniffer) ([`phpcs.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpcs.xml.dist)) 
-* [**PHPStan**](https://github.com/phpstan/phpstan) ([`phpstan.neon`](https://github.com/php-tuf/composer-stager/blob/develop/phpstan.neon))
-* [**Psalm**](https://github.com/vimeo/psalm) ([`psalm.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/psalm.xml.dist))
-* [**PHPMD**](https://github.com/phpmd/phpmd) ([`phpmd.xml`](https://github.com/php-tuf/composer-stager/blob/develop/phpmd.xml))
-* [**Rector**]() ([`rector.php`](https://github.com/php-tuf/composer-stager/blob/develop/rector.php))
-* [**Grumphp**](https://github.com/phpro/grumphp) ([`grumphp.yml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/grumphp.yml.dist))
+See also [Automated testing](Automated-testing).
 
 ## Style guide
 
