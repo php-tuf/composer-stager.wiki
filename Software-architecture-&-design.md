@@ -6,13 +6,17 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 ```yaml
 .
 ├── config # Application configuration, e.g., the services container.
-├── phpstan # Custom PHPStan rules.
-├── src # Production code, organized by application layer, cf. deptrac.yaml
-│   ├── Domain
-│   └── Infrastructure
+├── docs # Documentation.
+├── src # Production code, organized by application layer.
+│   ├── API # The public API (aka, Domain) is covered by the BC promise and can be depended upon by external code.
+│   └── Internal # Implementations (aka, Infrastructure) is not covered by the BC promise and cannot be depended upon by external code.
 ├── tests # Automated tests (PHPUnit).
+├── tools # Custom static analysis and non-functional quality attribute testing.
+│   ├── PHPBench
+│   ├── PHPCS
+│   └── PHPStan
 ├── var # Temporary files (created by testing tools) that do not get committed to the repository.
-└── <root> # Standard project documentation and config files, e.g., README.md and composer.json.
+└── <root> # Standard config files, e.g., composer.json, phpcs.xml.dist.
 ```
 
 ## Software architecture
@@ -20,4 +24,4 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 The project aspires to a good [domain-driven design](https://martinfowler.com/bliki/DomainDrivenDesign.html). It begins with separate API (domain) and internal (infrastructure) layers (where the internal layer may depend on the API, but not the other way around). Classes are organized into services, value objects, aggregates, and other domain concepts. c.f. [Domain-Driven Design: Tackling Complexity in the Heart of Software ](https://www.goodreads.com/book/show/179133.Domain_Driven_Design) by Eric Evans.
 
 The design details are enforced, as much as possible, by automated tools.
-See [Coding standards & style guide](https://github.com/php-tuf/composer-stager/wiki/Coding-standards-&-style-guide).
+See [Automated testing & analysis](https://github.com/php-tuf/composer-stager/wiki/Automated-testing-&-analysis).
