@@ -9,7 +9,7 @@ The overall directory structure conforms to the [Standard PHP package skeleton s
 ├── docs # Documentation.
 ├── src # Production code, organized by application layer.
 │   ├── API # The public API (aka, Domain) is covered by the BC promise and can be depended upon by external code.
-│   └── Internal # Implementations (aka, Infrastructure) is not covered by the BC promise and cannot be depended upon by external code.
+│   └── Internal # Implementations (aka, Infrastructure) are not covered by the BC promise and cannot be depended upon by external code.
 ├── tests # Automated tests (PHPUnit).
 ├── tools # Custom static analysis and non-functional quality attribute testing.
 │   ├── PHPBench
