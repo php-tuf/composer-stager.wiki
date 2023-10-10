@@ -1,4 +1,4 @@
-Composer Stager uses a [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) branch management strategy with [Semantic Versioning 2.0.0](https://semver.org/).
+Composer Stager uses a [Gitflow](https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow) branch management strategy with [Semantic Versioning 2.0.0](https://semver.org/), optionally using [https://github.com/nvie/gitflow](https://github.com/nvie/gitflow)'s Git extensions.
 
 ## Examples
 
