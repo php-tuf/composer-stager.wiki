@@ -1,8 +1,8 @@
 <!-- Modeled on https://www.drupal.org/about/core/policies/core-change-policies/bc-policy. -->
 
-This document defines which parts of the Composer Stager codebase are considered stable and reliable APIs, and which parts client code should not rely on.
+This document defines the Backwards compatibility (BC) promise, i.e., which parts of the Composer Stager codebase are considered stable and reliable APIs, and which parts client code should not rely on.
 
-## API definition
+## Code API
 
 All classes in the Composer Stager codebase are designated either public or internal:
 
@@ -23,6 +23,10 @@ The source code in `src/API` constitutes the public API, including interfaces, t
 ### @internal
 
 All other source code, i.e., in `src/Internal`, is considered internal. This includes, by extension, dependencies and class hierarchies. Most notably, that means that preconditions may be added or changed at any time. As long as you use a service container with autowiring enabled, such changes will be automatically applied without interruption to you. As long as you depend on interfaces, you can still replace concrete implementations and decorate preconditions.
+
+## Translatable strings
+
+The various "UI" strings--for labels, descriptions, and messages--are subject to the BC promise for the purpose of translatability only. Nevertheless, many of them are dynamic, and string comparison should never be used on them for conditional logic. For that, use exception classes and codes instead.
 
 ## See also
 
