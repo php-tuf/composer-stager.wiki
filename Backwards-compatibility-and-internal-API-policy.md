@@ -30,4 +30,4 @@ The various "UI" strings--for labels, descriptions, and messages--are subject to
 
 ## See also
 
-[Library compatibility policy](https://github.com/php-tuf/composer-stager/wiki/Library-compatibility-policy)
+- [Library compatibility policy](https://github.com/php-tuf/composer-stager/wiki/Library-compatibility-policy)
