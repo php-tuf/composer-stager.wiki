@@ -26,7 +26,7 @@ All other source code, i.e., in `src/Internal`, is considered internal. This inc
 
 ## Translatable strings
 
-The various "UI" strings--for labels, descriptions, and messages--are subject to the BC promise for the purpose of translatability only. Nevertheless, many of them are dynamic, and string comparison should never be used on them for conditional logic. For that, use exception classes and codes instead.
+The various "UI" strings--for labels, descriptions, and messages--are subject to the BC promise for the purpose of translatability. Nevertheless, many of them are dynamic, and string comparison should never be used on them for conditional logic.
 
 ## See also
 
