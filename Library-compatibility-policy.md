@@ -18,4 +18,4 @@ Support branches **may** be maintained for compatibility with older versions on 
 
 ## See also
 
-[Backwards compatibility and internal API policy](https://github.com/php-tuf/composer-stager/wiki/Backwards-compatibility-and-internal-API-policy)
+- [Backwards compatibility and internal API policy](https://github.com/php-tuf/composer-stager/wiki/Backwards-compatibility-and-internal-API-policy)
