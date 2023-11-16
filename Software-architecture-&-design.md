@@ -25,3 +25,16 @@ The project aspires to a good [domain-driven design](https://martinfowler.com/bl
 
 The design details are enforced, as much as possible, by automated tools.
 See [Automated testing & analysis](https://github.com/php-tuf/composer-stager/wiki/Automated-testing-&-analysis).
+
+## Interface additions
+
+Stable interfaces are essential to providing a reliable public API. In other words, once a PHP interface has been released, nothing can be added to it without breaking client implementations. Instead, if a new method is needed, it should be added to a _new_ interface, even if it would otherwise [cohere](https://en.wikipedia.org/wiki/Cohesion_(computer_science)) better with the first one. Take the following example:
+
+- An `ExampleInterface` in a stable release has a single method: `::one()`.
+- A client creates a `MyExample` implementation.
+- If a new method, `::two()`, is added to `ExampleInterface`, `MyExample` will break as soon as it is released.
+- Instead, `Example2Interface` should be created for the new method. That way, `MyExample` will be unaffected.
+- Per [Semver](https://semver.org/), `Example2Interface` should be released in the next minor version.
+- It may be deprecated later and merged into the original `ExampleInterface` in the next major version.
+
+The obvious risk with this approach is proliferating [lazy interfaces](https://refactoring.guru/smells/lazy-class). It is therefore imperative to use it judiciously and strive for small, [single-responsibility](https://en.wikipedia.org/wiki/Single-responsibility_principle) interfaces.
