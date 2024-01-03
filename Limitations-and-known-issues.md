@@ -1,4 +1,4 @@
-1. Many types of hard links and soft links (symlinks) are not supported. [See details and rationale.](https://github.com/php-tuf/composer-stager/blob/develop/src/Domain/Service/Precondition/README.md#symlinks)
+1. Many types of hard links and soft links (symlinks) are not supported. [See details and rationale.](https://github.com/php-tuf/composer-stager/blob/develop/docs/preconditions/README.md#symlinks)
 
 1. rsync versions 2.x and 3.x are supported.
 
