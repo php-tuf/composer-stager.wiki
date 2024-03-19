@@ -10,7 +10,7 @@
 
 1. The active and staging directories cannot be nested one inside the other.
 
-1. The active and staging directories cannot be on separate volumes. (This may prevent use of the temp directory.)
+1. The active and staging directories cannot be on separate volumes. This may prevent use of the temp directory. It _may_ be possible to work around this limitation by creating a symlink on one volume that points to the other directory across the volume boundary, but this has not been tested and is not officially supported.
 
 1. [Universal naming convention (UNC) paths](https://docs.microsoft.com/en-us/dotnet/standard/io/file-path-formats#unc-paths) are not supported.
 
