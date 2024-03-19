@@ -4,6 +4,8 @@
 
 1. Having the active and staging directories both in the temp directory is not supported.
 
+1. Syncing via remote protocols such as `scp://` is not supported.
+
 1. Not all services do anything with the output callback.
 
 ## Windows-specific
