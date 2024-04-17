@@ -6,7 +6,7 @@
 1. Create a release tag. (See [Branching & versioning](Branching-&-versioning).)
     1. Choose a [semantic version](https://semver.org/) number (`x.y.z`).
     1. Start the release with `git flow release start x.y.z`.
-    1. If the release is a new major version (e.g., `v1.0.0`), update `composer.json:extra.branch-alias.dev-develop` accordingly. (See [branch aliases](https://getcomposer.org/doc/articles/aliases.md).)
+    1. If the release is a new major version (e.g., `v1.0.0`), update the [branch alias](https://getcomposer.org/doc/articles/aliases.md) at `composer.json:extra.branch-alias.dev-develop` accordingly.
     1. Finish the release with `git flow release finish x.y.z`.
     1. Push the release tag to GitHub along with the updated `develop` and `main` branches.
 1. [Create a GitHub release.](https://help.github.com/articles/creating-releases/)
