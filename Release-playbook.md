@@ -10,6 +10,7 @@
     1. If the release is a new major version (e.g., `v1.0.0`), update the [branch alias](https://getcomposer.org/doc/articles/aliases.md) at `composer.json:extra.branch-alias.dev-develop` accordingly.
     1. Finish the release with `git flow release finish x.y.z`.
     1. Push the release tag to GitHub along with the updated `develop` and `main` branches.
+    1. Wait for CI tests to pass.
 1. [Create a GitHub release.](https://help.github.com/articles/creating-releases/)
     1. Set the tag version and release title both to the new version number.
 1. Update the package at https://packagist.org/packages/php-tuf/composer-stager to publish the new release. Delete any extraneous versions it may create, e.g., `dev-feature/example`.
