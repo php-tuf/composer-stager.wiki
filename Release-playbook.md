@@ -11,6 +11,5 @@
     1. Finish the release with `git flow release finish x.y.z`.
     1. Push the release tag to GitHub along with the updated `develop` and `main` branches.
     1. Wait for CI tests to pass.
-1. [Create a GitHub release.](https://help.github.com/articles/creating-releases/)
-    1. Set the tag version and release title both to the new version number.
+1. [Create a GitHub release](https://help.github.com/articles/creating-releases/) using the "Generate release notes" button to set the title and description.
 1. Update the package at https://packagist.org/packages/php-tuf/composer-stager to publish the new release. Delete any extraneous versions it may create, e.g., `dev-feature/example`.
