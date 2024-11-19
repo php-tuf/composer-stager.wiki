@@ -4,7 +4,7 @@
 
 1. Many types of hard links and soft links (symlinks) are not supported. [See details and rationale.](https://github.com/php-tuf/composer-stager/blob/develop/docs/preconditions/README.md#symlinks)
 
-1. Having Composer installed as a PHAR, e.g., `composer.phar`, is not support. See https://github.com/php-tuf/composer-stager/issues/356. (Work around the issue by renaming your executable to `composer` (no extension) or adding a symlink to it named `composer` in your `$PATH`.)
+1. Having Composer installed as a PHAR, e.g., `composer.phar`, is not supported. See https://github.com/php-tuf/composer-stager/issues/356. (Work around the issue by renaming your executable to `composer` (no extension) or adding a symlink to it named `composer` in your `$PATH`.)
 
 1. Having the active and staging directories both in the temp directory is not supported.
 
