@@ -2,7 +2,7 @@
 
 Composer Stager uses [**PHP_CodeSniffer** (PHPCS)](https://github.com/squizlabs/PHP_CodeSniffer) ([`phpcs.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpcs.xml.dist)) to automatically enforce as many coding standards as possible.
 
-See also [Automated testing](Automated-testing).
+See also [Automated testing & static analysis](Automated-testing-&-analysis).
 
 ## Style guide
 
