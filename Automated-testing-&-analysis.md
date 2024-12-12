@@ -2,7 +2,7 @@ Composer Stager aims at the highest level of quality standards. As many as possi
 
 ## Functional & unit testing
 
-It uses [PHPUnit](https://phpunit.de/) ([`phpunit.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpunit.xml.dist)) for functional and isolated unit testing. The quality of the tests themselves is analyzed using [Infection](https://infection.github.io/) ([`infection.json5.dist`](https://github.com/php-tuf/composer-stager/blob/develop/infection.json5.dist)) for mutation testing.
+It uses [PHPUnit](https://phpunit.de/) ([`phpunit.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpunit.xml.dist)) for functional and isolated unit testing. The quality of the tests themselves is analyzed using [Infection](https://infection.github.io/) ([`infection.json5.dist`](https://github.com/php-tuf/composer-stager/blob/develop/tools/infection.json5.dist)) for mutation testing.
 
 ## Static analysis
 
@@ -10,10 +10,8 @@ Architecture and design policies are enforced and probable bugs are detected by 
 
 * [**PHP_CodeSniffer** (PHPCS)](https://github.com/squizlabs/PHP_CodeSniffer) ([`phpcs.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/phpcs.xml.dist)) 
 * [**PHPStan**](https://github.com/phpstan/phpstan) ([`phpstan.neon`](https://github.com/php-tuf/composer-stager/blob/develop/phpstan.neon))
-* [**Psalm**](https://github.com/vimeo/psalm) ([`psalm.xml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/psalm.xml.dist))
-* [**PHPMD**](https://github.com/phpmd/phpmd) ([`phpmd.xml`](https://github.com/php-tuf/composer-stager/blob/develop/phpmd.xml))
-* [**Rector**]() ([`rector.php`](https://github.com/php-tuf/composer-stager/blob/develop/rector.php))
-* ...and more. See [**GrumPHP**](https://github.com/phpro/grumphp) tasks in [`grumphp.yml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/grumphp.yml.dist).
+* [**Rector**]() ([`rector.php`](https://github.com/php-tuf/composer-stager/blob/develop/tools/rector.php))
+* ...and more. See [**GrumPHP**](https://github.com/phpro/grumphp) tasks in [`grumphp.yml.dist`](https://github.com/php-tuf/composer-stager/blob/develop/tools/grumphp.yml.dist).
 
 See also the [Coding standards & style guide](https://github.com/php-tuf/composer-stager/wiki/Coding-standards-&-style-guide).
 
@@ -23,4 +21,4 @@ Performance testing is done on multiple operating systems with [PHPBench](https:
 
 ## Automation
 
-It uses [GitHub Actions](https://github.com/features/actions) ([`.github`](https://github.com/php-tuf/composer-stager/tree/develop/.github)) to run its full test suite and quality tools on pull requests and on a regular schedule. It uses  for automation.
+It uses [GitHub Actions](https://github.com/features/actions) ([`.github`](https://github.com/php-tuf/composer-stager/tree/develop/.github)) to run its full test suite and essential quality tools on pull requests and on a regular schedule.
