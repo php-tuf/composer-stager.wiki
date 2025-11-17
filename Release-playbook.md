@@ -2,7 +2,7 @@
     1. [Check the issue queue](https://github.com/php-tuf/composer-stager/issues) for critical issues.
     1. Search the codebase for important `@todo` comments.
 1. Make sure your local branches are current.
-1. Run automated tests with `composer all`.
+1. Run automated tests with `composer test`.
 1. Make sure any needed documentation changes have been made--in the codebase and in the Wiki.
 1. Create a release tag. (See [Branching & versioning](Branching-&-versioning).)
     1. Choose a [semantic version](https://semver.org/) number (`x.y.z`).
