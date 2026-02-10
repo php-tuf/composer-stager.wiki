@@ -15,9 +15,11 @@ Architecture and design policies are enforced and probable bugs are detected by 
 
 See also the [Coding standards & style guide](https://github.com/php-tuf/composer-stager/wiki/Coding-standards-&-style-guide).
 
+<!--
 ## Performance testing
 
 Performance testing is done on multiple operating systems with [PHPBench](https://phpbench.readthedocs.io/) ([`phpbench.json`](https://github.com/php-tuf/composer-stager/blob/develop/phpbench.json)).
+-->
 
 ## Automation
 
